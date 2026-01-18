@@ -1,0 +1,13 @@
+pandas
+numpy
+scikit-learn
+surprise
+tensorflow
+optuna
+tensorflow-model-optimization
+fuzzywuzzy  # For search matching
+joblib      # For model saving
+matplotlib  # For visualizations
+seaborn
+python-Levenshtein
+ipywidgets

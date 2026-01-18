@@ -1,0 +1,42 @@
+# Existing
+venv/
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+*.egg-info/
+dist/
+build/
+
+# Jupyter
+.ipynb_checkpoints/
+*.ipynb_checkpoints
+
+# Models (DO NOT COMMIT - Too large)
+models/*.pkl
+models/*.h5
+models/*.keras
+models/*.tflite
+models/*.pb
+
+# Data (Optional - keep processed CSVs, ignore raw)
+data/*.csv
+data/*.pkl
+data/*.xml
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Environment
+.env
+.env.local
